@@ -1,45 +1,58 @@
-<h1 align="center">Hi everyone! 👋</h1>
-<!-- Line -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+<h1 align="center">Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="5%"></a>, I'm Paulo Victor</h1>
+<h3 align="center">
+Software Engineer | Backend & APIs | Go, PHP, NestJS | AWS | Angular & Vue
+</h3>
 
-<!-- Bio -->
-I'm passionate about technology and love building solutions that make a difference. As a software engineer with expertise in PHP, Laravel, and Node.js, I focus on creating scalable, efficient, and user-friendly applications.
+<p align="center">
+Building scalable systems, APIs and real-world solutions.
+</p>
 
-I enjoy working across the stack to bring ideas to life, from crafting robust backends to designing APIs that power seamless user experiences. Collaboration is key, and I've had the opportunity to work with amazing teams of developers, designers, and stakeholders to deliver impactful projects.
+---
 
-I'm always eager to learn and explore new technologies, and I believe the future of development is limitless. Let’s build it together! 🚀
+## 👨‍💻 About Me
 
-<!-- Line -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+I'm a **Software Engineer** focused on building **scalable backend systems and APIs** using **Go, PHP and NestJS**, with strong experience deploying and maintaining applications on **AWS**.
 
-<!-- Statistic -->
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=paulllo-victor&include_all_commits=true&theme=tokyonight)
-<br>
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=paulllo-victor&layout=compact&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
+I work across the stack when needed, integrating robust backends with modern frontends built in **Angular and Vue**.  
+My main interests are **system design, performance, clean architecture and cloud-native applications**.
 
-<!-- Language -->
-## Language
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/php/php.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/laravel/laravel.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/vue/vue.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/bootstrap/bootstrap.png"></code>
+I enjoy solving real business problems and collaborating with teams to deliver reliable and maintainable software.
 
-<br><br><br>
-![profile](https://komarev.com/ghpvc/?username=paulllo-victor&color=blue)\
+---
 
-<!--
-**ijlalWindhi/ijlalWindhi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️ Tech Stack
 
-Here are some ideas to get you started:
+### Backend & APIs
+<p>
+  <a href="https://go.dev/"><img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/></a>
+  <a href="https://www.php.net/"><img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/></a>
+  <a href="https://nestjs.com/"><img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white"/></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Cloud & Infrastructure
+<p>
+  <a href="https://aws.amazon.com/"><img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900"/></a>
+</p>
+
+### Frontend
+<p>
+  <a href="https://angular.io/"><img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"/></a>
+  <a href="https://vuejs.org/"><img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D"/></a>
+</p>
+
+---
+
+## 🚧 What I'm Currently Working On
+- Backend APIs and microservices
+- Cloud-based applications on AWS
+- Performance and scalability improvements
+- Clean architecture and system design
+
+## 📫 Connect with Me
+
+- 💼 LinkedIn: **www.linkedin.com/in/paulo-victor-22b615182**
+- ✉️ Email: **paulllo.v.m.s@gmail.com**
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=paulllo-victor&color=blue" />
+</p>
